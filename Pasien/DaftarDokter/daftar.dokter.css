@@ -1,0 +1,262 @@
+/* DASHBOARD DOKTER */
+body {
+  display: flex;
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--light-bg);
+  color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar .logo {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  font-weight: 600;
+}
+
+.sidebar .logo img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 10px;
+}
+
+.sidebar nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background-color: var(--secondary);
+}
+
+.sidebar nav a.logout {
+  margin-top: auto;
+  background-color: #fff;
+  color: var(--primary);
+  text-align: center;
+}
+
+/* MAIN */
+.main-content {
+  margin-left: 300px;
+  margin-right: 30px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  background: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: flex-end;
+  border-bottom: 1px solid #ddd;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.user-info img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/* ==== MAIN ==== */
+.main {
+  margin-left: 260px;
+  padding: 30px;
+  width: 100%;
+}
+
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.admin-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+/* HERO */
+.hero {
+  background: linear-gradient(90deg,#9159b0 ,#6b2c91);
+  color: white;
+  padding: 2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.hero img {
+  width: 180px;
+  height: 180px;
+  margin-right: 6%;
+  border-radius: 90%;
+  object-fit: cover;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h2 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-weight: bold;
+  color: #fff;
+}
+/* MAIN CHARACTER */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fb;
+  color: #333;
+}
+
+/* Banner atas */
+.top-banner {
+  color: var(--primary);
+  text-align: center;
+  padding: 30px 0;
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 40px;
+}
+
+.top-banner h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fb;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+/* Grid container */
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 0 40px 60px;
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Card Dokter */
+.doctor-card {
+  background-color: white;
+  border-radius: 15px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #eee;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.doctor-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.doctor-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.doctor-card p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.schedule {
+  display: block;
+  color: #05a34a;
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* Tombol */
+.btn-purple {
+  background-color: #6b2c91;
+  color: white;
+  border: none;
+  border-radius: 100px;
+  padding: 10px 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+.btn-purple:hover {
+  background-color: #541f73;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .doctor-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+

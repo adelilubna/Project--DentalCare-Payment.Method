@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Aktivitas | Joy Dental</title>
+  <link rel="stylesheet" href="/Admin/assets/global.css">
+  <link rel="stylesheet" href="report.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="dashboard-page">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo">
+      <span>Joy Dental</span>
+    </div>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Antrean Pasien</a>
+      <a href="#">Riwayat Konsultasi</a>
+      <a class="active" href="#">Laporan Aktivitas</a>
+      <a href="#">Profil Dokter</a>
+      <a href="#" class="logout">Keluar</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <h1>Joy Dental</h1>
+      <div class="user-info">
+        <span>Go Yoon Joung | Dokter</span>
+        <img src="/Admin/assets/images/admin.jpg" alt="Admin">
+      </div>
+    </header>
+
+    <!-- LAPORAN -->
+    <section class="report-container">
+      <h1 class="report-title">Laporan Aktivitas</h1>
+      <p class="report-subtitle">Ringkasan statistik dan grafik aktivitas reservasi dan janji temu.</p>
+
+      <div class="filter-tabs">
+        <button class="tab active">Semua</button>
+        <button class="tab">Akan Datang</button>
+        <button class="tab">Selesai</button>
+        <button class="tab">Dibatalkan</button>
+      </div>
+
+      <div class="filter-bar">
+        <input type="date" value="2025-10-30">
+        <button class="btn-show">Tampilkan</button>
+      </div>
+
+      <div class="stats-container">
+        <div class="stat-card"><div class="icon">🧑‍⚕️</div><div><p>Total Dokter</p><h3>10</h3></div></div>
+        <div class="stat-card"><div class="icon">👥</div><div><p>Total Pasien</p><h3>10</h3></div></div>
+        <div class="stat-card"><div class="icon">🏥</div><div><p>Total Layanan</p><h3>10</h3></div></div>
+        <div class="stat-card"><div class="icon">📅</div><div><p>Janji Temu</p><h3>10</h3></div></div>
+      </div>
+
+      <div class="chart-section">
+        <h2>Grafik Janji Temu</h2>
+        <canvas id="janjiChart"></canvas>
+      </div>
+
+      <div class="table-container">
+        <div class="table-header">Detail Janji Temu</div>
+        <table>
+          <thead>
+            <tr><th>No</th><th>Nama Pasien</th><th>Dokter</th><th>Layanan</th><th>Tanggal & Waktu</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Mario Maurer</td><td>Dr. drg Amanda S</td><td>Perawatan Gigi</td><td>02/10/2025</td></tr>
+            <tr><td>2</td><td>Mario Maurer</td><td>Dr. drg Amanda S</td><td>Perawatan Gigi</td><td>02/10/2025</td></tr>
+            <tr><td>3</td><td>Mario Maurer</td><td>Dr. drg Amanda S</td><td>Perawatan Gigi</td><td>02/10/2025</td></tr>
+            <tr><td>4</td><td>Mario Maurer</td><td>Dr. drg Amanda S</td><td>Perawatan Gigi</td><td>02/10/2025</td></tr>
+            <tr><td>5</td><td>Mario Maurer</td><td>Dr. drg Amanda S</td><td>Perawatan Gigi</td><td>02/10/2025</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const ctx = document.getElementById('janjiChart');
+    new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+        datasets: [{
+          data: [15,10,15,35,70,30,90],
+          borderColor: '#6b2c91',
+          backgroundColor: 'rgba(107,44,145,0.1)',
+          tension: 0.4,
+          fill: true,
+          pointRadius: 4,
+          pointBackgroundColor: '#6b2c91'
+        }]
+      },
+      options: {
+        plugins: { legend: { display: false } },
+        scales: { y: { beginAtZero: true }, x: { grid: { display: false } } }
+      }
+    });
+  </script>
+</body>
+</html>

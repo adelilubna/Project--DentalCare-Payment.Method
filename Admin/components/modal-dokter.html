@@ -1,0 +1,50 @@
+<div class="modal-overlay" id="doctor-modal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>Tambah Dokter</h2>
+      <button class="close-modal" onclick="closeDoctorModal()">×</button>
+    </div>
+
+    <div class="modal-body">
+      <label>Nama</label>
+      <input type="text" placeholder="Nama Dokter">
+
+      <label>Email</label>
+      <input type="email" placeholder="Email Dokter">
+
+      <h3>Jadwal Dokter</h3>
+      <div class="day-tabs">
+        <button class="active">Sen</button>
+        <button>Sel</button>
+        <button>Rab</button>
+        <button>Kam</button>
+        <button>Jum</button>
+        <button>Sab</button>
+        <button>Min</button>
+      </div>
+
+      <label>Status Aktif</label>
+      <select>
+        <option>Aktif</option>
+        <option>Non-aktif</option>
+      </select>
+
+      <label>Waktu Mulai</label>
+      <input type="time">
+
+      <label>Waktu Selesai</label>
+      <input type="time">
+
+      <label>Kapasitas Maksimal</label>
+      <input type="number" min="1">
+
+      <label>Layanan</label>
+      <input type="text" placeholder="Jenis layanan">
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn-secondary" onclick="closeDoctorModal()">Batal</button>
+      <button class="btn-primary">Simpan</button>
+    </div>
+  </div>
+</div>

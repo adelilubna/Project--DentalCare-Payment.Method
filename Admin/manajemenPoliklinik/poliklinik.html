@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Poliklinik | Joy Dental</title>
+  <link rel="stylesheet" href="poliklinik.css">
+  <link rel="stylesheet" href="global.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo">
+      <h2>Joy Dental</h2>
+    </div>
+    <nav class="menu">
+      <p class="menu-title">CLINIC</p>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Janji Temu</a></li>
+        <li><a href="#">Dokter</a></li>
+        <li class="active"><a href="#">Poliklinik</a></li>
+        <li><a href="#">Tiket Antrean</a></li>
+        <li><a href="#">Profil</a></li>
+        <li><a href="#">Bantuan</a></li>
+      </ul>
+      
+      <p class="menu-title">ADMIN</p>
+      <ul>
+        <li><a href="#">Manajemen Pengguna</a></li>
+        <li><a href="#">Manajemen Dokter</a></li>
+        <li class="active"><a href="#">Manajemen Poliklinik</a></li>
+        <li><a href="#">Keluar</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar">
+      <h1>Manajemen Poliklinik</h1>
+      <div class="user-info">
+        <p>Admin</p>
+        <img src="/Admin/assets/images/admin.jpg" alt="Admin">
+      </div>
+    </header>
+
+    <section class="content">
+      <div class="content-header">
+        <div>
+          <h2>12 Poliklinik</h2>
+          <p>Kelola data poliklinik, termasuk jadwal, kapasitas, dan dokter penanggung jawab.</p>
+        </div>
+        <button class="btn-add"onclick="openPoliModal()">+ Tambah Poliklinik</button>
+      </div>
+
+      <div class="poliklinik-grid">
+        <div class="poliklinik-card">
+          <div class="poliklinik-top">
+            <img src="/Admin/assets/images/gigi.png" alt="Klinik Anak">
+            <div>
+              <h3>Klinik Gigi Anak</h3>
+              <p class="spesialis">Dokter Gigi Anak</p>
+            </div>
+          </div>
+
+          <div class="poliklinik-info">
+            <p>🏢 Ruang 101, Lantai 1</p>
+            <p>👥 Kapasitas 30 orang</p>
+            <p>📅 Terdaftar: 20 Okt 2025</p>
+            <p>🕓 Jam Layanan: 08.00 - 15.30 WIB</p>
+            <p>👩‍⚕️ Penanggung jawab: drg. Go Yoon Joung</p>
+          </div>
+
+          <div class="poliklinik-footer">
+            <button class="btn-setting">⚙️</button>
+          </div>
+        </div>
+
+        <!-- Card lain -->
+        <div class="poliklinik-card">
+          <div class="poliklinik-top">
+            <img src="/Admin/assets/images/gigi.png" alt="Klinik Umum">
+            <div>
+              <h3>Klinik Umum</h3>
+              <p class="spesialis">Dokter Umum</p>
+            </div>
+          </div>
+          <div class="poliklinik-info">
+            <p>🏢 Ruang 103, Lantai 1</p>
+            <p>👥 Kapasitas 25 orang</p>
+            <p>📅 Terdaftar: 10 Sep 2025</p>
+            <p>🕓 Jam Layanan: 09.00 - 16.00 WIB</p>
+            <p>👩‍⚕️ Penanggung jawab: dr. Kim Haneul</p>
+          </div>
+          <div class="poliklinik-footer">
+            <button class="btn-setting">⚙️</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="/Admin/js/poliklinik-modal.js"></script>
+</body>
+</html>

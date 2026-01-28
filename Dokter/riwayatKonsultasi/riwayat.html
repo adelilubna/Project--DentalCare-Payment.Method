@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riwayat Konsultasi | Joy Dental</title>
+    <link rel="stylesheet" href="riwayat.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo" />
+            <span>Joy Dental</span>
+        </div>
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#">Antrean Pasien</a>
+            <a class="active" href="#">Riwayat Konsultasi</a>
+            <a href="#">Laporan Harian</a>
+            <a href="#">Profil Dokter</a>
+            <a href="#" class="logout">Keluar</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <header class="topbar">
+            <h1>Joy Dental</h1>
+            <div class="user-info">
+                <span>Go Yoon Joung | Dokter</span>
+                <img src="/Admin/assets/images/admin.jpg" alt="Admin" />
+            </div>
+        </header>
+
+        <section class="content">
+            <h2 class="title">Riwayat Konsultasi</h2>
+
+            <!-- STATISTIK -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="icon">📅</div>
+                    <div>
+                        <p>Total Konsultasi</p>
+                        <h3>30</h3>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">📅</div>
+                    <div>
+                        <p>Konsultasi Minggu ini</p>
+                        <h3>12</h3>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="icon">📅</div>
+                    <div>
+                        <p>Konsultasi Bulan ini</p>
+                        <h3>18</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FILTER TABS -->
+            <div class="tabs">
+                <button class="tab active">Harian</button>
+                <button class="tab">Mingguan</button>
+                <button class="tab">Bulanan</button>
+                <button class="tab">Tahunan</button>
+            </div>
+
+            <!-- FILTER DATE -->
+            <div class="filter-bar">
+                <input type="date" value="2025-10-30" />
+                <button class="btn-show">Tampilkan</button>
+            </div>
+
+            <!-- TABLE -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Pasien</th>
+                            <th>Email / Phone</th>
+                            <th>Umur</th>
+                            <th>Jenis Kelamin</th>
+                            <th>Tanggal & Waktu</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="empty-row">
+                            <td colspan="7">
+                                <div class="empty-state">
+                                    <div class="empty-icon">🗓️</div>
+                                    <p>Tidak ada janji temu<br>untuk tanggal 30 Oktober 2025</p>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<div class="modal-overlay" id="modal-poliklinik">
+  <div class="modal-box">
+
+    <div class="modal-header">
+      <h2>Ubah Data Layanan</h2>
+      <button class="close-modal" onclick="closePoliModal()">×</button>
+    </div>
+
+    <div class="modal-body">
+
+      <label>Nama Layanan</label>
+      <input type="text" placeholder="Nama layanan">
+
+      <label>Ruangan</label>
+      <input type="text" placeholder="Ruang 101, Lantai 1">
+
+      <label>Kapasitas Maksimal</label>
+      <input type="number" min="1">
+
+      <label>Deskripsi</label>
+      <textarea placeholder="Deskripsi layanan"></textarea>
+
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn-secondary" onclick="closePoliModal()">Batal</button>
+      <button class="btn-primary">Simpan</button>
+    </div>
+
+    <button class="btn-delete">
+      🗑️ Hapus Akun
+    </button>
+
+  </div>
+</div>

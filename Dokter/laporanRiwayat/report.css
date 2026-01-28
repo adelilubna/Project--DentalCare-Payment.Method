@@ -1,0 +1,265 @@
+
+body {
+  display: flex;
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--light-bg);
+  color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar .logo {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  font-weight: 600;
+}
+
+.sidebar .logo img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 10px;
+}
+
+.sidebar nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background-color: var(--secondary);
+}
+
+.sidebar nav a.logout {
+  margin-top: auto;
+  background-color: #fff;
+  color: var(--primary);
+  text-align: center;
+}
+
+/* MAIN */
+.main-content {
+  margin-left: 250px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin-right: auto;
+  padding: 0 2rem;
+}
+
+/* TOPBAR */
+.topbar {
+  background: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.topbar h1 {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--primary);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-info img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info span {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* REPORT CONTENT */
+.report-container {
+  padding: 2rem 0;
+}
+
+.report-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.report-subtitle {
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+/* FILTERS */
+.filter-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.filter-tabs .tab {
+  border: none;
+  background: #fff;
+  border-radius: 5px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: var(--font-main);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.filter-tabs .tab.active {
+  background: var(--primary);
+  color: white;
+}
+
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.filter-bar input[type="date"] {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.btn-show {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-show:hover {
+  background: var(--secondary);
+}
+
+/* STATS */
+.stats-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: white;
+  flex: 1;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat-card .icon {
+  font-size: 1.8rem;
+  color: var(--primary);
+}
+
+.stat-card p {
+  color: gray;
+  margin-bottom: 0.25rem;
+}
+
+.stat-card h3 {
+  margin: 0;
+  color: var(--primary);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* CHART SECTION */
+.chart-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.chart-section h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+/* TABLE */
+.table-container {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.table-header {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th,
+.table-container td {
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.table-container th {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  .main-content {
+    margin: 0;
+    padding: 1rem;
+  }
+  .stats-container {
+    flex-direction: column;
+  }
+}

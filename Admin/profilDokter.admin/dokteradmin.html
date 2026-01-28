@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Dokter | Joy Dental</title>
+  <link rel="stylesheet" href="dokteradmin.css"> 
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo">
+        <h2>Joy Dental</h2>
+      </div>
+
+      <nav class="menu">
+        <p class="menu-title">CLINIC</p>
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Janji Temu</a></li>
+          <li><a href="#">Dokter</a></li>
+          <li><a href="#">Poliklinik</a></li>
+          <li><a href="#">Tiket Antrean</a></li>
+          <li class="active"><a href="#">Profil Dokter</a></li>
+          <li><a href="#">Bantuan</a></li>
+        </ul>
+
+        <p class="menu-title">DOCTOR</p>
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Antrean Pasien</a></li>
+          <li><a href="#">Riwayat Konsultasi</a></li>
+          <li><a href="#">Laporan Harian</a></li>
+          <li><a href="#">Profil Dokter</a></li>
+        </ul>
+
+        <p class="menu-title">ADMIN</p>
+        <ul>
+          <li><a href="#">Manajemen Pengguna</a></li>
+          <li><a href="#">Manajemen Dokter</a></li>
+          <li><a href="#">Manajemen Poliklinik</a></li>
+          <li><a href="#">Keluar</a></li>
+        </ul>
+      </nav>
+    </aside>
+  <main class="main">
+      <header class="topbar">
+        <div class="admin-info">
+          <span>Admin | Go Yoon Joung</span>
+          <img src="/Admin/assets/images/admin.jpg" alt="Admin">
+        </div>
+      </header>
+      <section class="welcome">
+        <div class="welcome-text">
+          <h2>Profil Dokter</h2>
+          <p>Kelola Informasi pribadi dan jadwal praktik</p>
+        </div>
+      </section>
+
+      <body class="dashboard-page">
+
+  <div class="profile-page">
+
+    <!-- KIRI: Profil + Jadwal -->
+    <div class="left-col">
+      <!-- PROFIL DOKTER -->
+      <div class="card profile-card">
+        <div class="edit-btn">✏️</div>
+        <img src="/Admin/assets/images/dokter.jpeg" alt="Foto Dokter" class="avatar">
+        <h3>Drg. Go Yoon Joung</h3>
+        <p class="specialty">Spesialis Gigi</p>
+
+        <div class="stats">
+          <div><span>0</span><p>Pasien</p></div>
+          <div><span>-</span><p>Tahun</p></div>
+          <div><span>0</span><p>Rating</p></div>
+        </div>
+
+        <div class="contact">
+          <h4>Kontak</h4>
+          <p>📧 goyoonjoung@gmail.com</p>
+          <p>📞 012394928304</p>
+        </div>
+      </div>
+
+      <!-- JADWAL PRAKTIK -->
+      <div class="card schedule-card">
+        <div class="card-header red">
+          <h4>📅 Jadwal Praktik</h4>
+          <span class="edit">✏️</span>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Hari</th>
+              <th>Poliklinik</th>
+              <th>Jam Praktik</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="3" class="empty">
+                <div class="empty-icon">ℹ️</div>
+                Tidak ada jadwal praktik terdaftar.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- KANAN: Ulasan + Janji Temu -->
+    <div class="right-col">
+
+      <!-- ULASAN PASIEN -->
+      <div class="card review-card">
+        <div class="card-header red">
+          <h4>💬 Ulasan Pasien</h4>
+        </div>
+        <div class="card-body">
+          <p>Belum ada ulasan pasien.</p>
+        </div>
+      </div>
+
+      <!-- JANJI TEMU -->
+      <div class="card appointment-card">
+        <div class="card-header red">
+          <h4>📋 Janji Temu Terbaru</h4>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Pasien</th>
+              <th>Tanggal</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="3" class="empty">Dokter tidak ditemukan.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>

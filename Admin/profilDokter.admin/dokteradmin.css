@@ -1,0 +1,278 @@
+:root {
+  --primary: #6B2C91;
+  --secondary: #9B5FCB;
+  --light-bg: #f9f9f9;
+  --text: #333;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--light-bg);
+  color: var(--text);
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ==== SIDEBAR ==== */
+.sidebar {
+  width: 260px;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 20px;
+  position: fixed;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar-header img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.sidebar-header h2 {
+  font-weight: 600;
+}
+
+.menu {
+  flex: 1;
+}
+
+.menu-title {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #ccc;
+  margin: 20px 0 8px;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu li {
+  margin-bottom: 6px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.menu li.active a,
+.menu a:hover {
+  background: var(--secondary);
+}
+/* ==== MAIN ==== */
+.main {
+  margin-left: 260px;
+  padding: 30px;
+  width: 100%;
+}
+
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.admin-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+/* ==== WELCOME ==== */
+.welcome {
+  background: linear-gradient(90deg,#9159b0, #6b2c91);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+.welcome-text h2 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.welcome-text p {
+  max-width: 550px;
+  margin: 10px 0;
+}
+
+.welcome-text h3 {
+  margin-top: 10px;
+  font-weight: 500;
+}
+body {
+  font-family: var(--font-main);
+  background-color: var(--light-bg);
+  color: var(--text);
+  margin: 0;
+  padding: 2rem;
+}
+
+/* LAYOUT */
+.profile-page {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.left-col {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* CARD BASE */
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.card-header {
+  background: #c0392b;
+  color: white;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-body {
+  padding: 1rem;
+  font-size: 0.95rem;
+}
+
+/* PROFILE CARD */
+.profile-card {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  position: relative;
+}
+
+.profile-card .edit-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--light-bg);
+  padding: 4px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.specialty {
+  color: gray;
+  font-size: 0.9rem;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 1rem 0;
+}
+
+.stats span {
+  color: var(--primary);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.contact {
+  text-align: left;
+  padding: 0 1rem;
+}
+
+.contact h4 {
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+/* TABLE STYLES */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #eee;
+  padding: 8px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+th {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 1rem;
+}
+
+.empty-icon {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .profile-page {
+    flex-direction: column;
+  }
+  .left-col, .right-col {
+    width: 100%;
+  }
+}

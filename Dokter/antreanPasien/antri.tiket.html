@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antrian Tiket | Joy Dental</title>
+    <link rel="stylesheet" href="antri.tiket.css">
+    <link rel="stylesheet" href="/Admin/assets/global.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo">
+      <span>Joy Dental</span>
+    </div>
+    <nav>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Antrean Pasien</a>
+      <a href="#">Riwayat Konsultasi</a>
+      <a href="#">Laporan Harian</a>
+      <a href="#">Profil Dokter</a>
+      <a href="#" class="logout">Keluar</a>
+    </nav>
+  </aside>
+
+    <div class="main-content">
+        <header class="topbar">
+            <h1>Joy Dental</h1>
+            <div class="user-info">
+                <span>Go Yoon Joung | Dokter</span>
+                <img src="/Admin/assets/images/admin.jpg" alt="Admin">
+            </div>
+        </header>
+
+        <section class="content">
+            <div class="content-header">
+                <div>
+                    <h2>Antrian Pasien</h2>
+                </div>
+                <button class="btn-add">6</button>
+            </div>
+
+            <div class="tiket-grid">
+                <!-- Kartu Antrian -->
+                <div class="tiket-card">
+                    <div class="tiket-header">
+                        <div class="kode">
+                            <span class="kode-value">A022</span>
+                            <span class="kode-title">Kode Antrian</span>
+                        </div>
+                    </div>
+
+                    <div class="tiket-body">
+                        <h4 class="kode-booking">111111111111</h4>
+                        <p class="dokter">👩‍⚕️ dr. Go Yoon Joung</p>
+                        <p class="jadwal">🗓️ Tuesday, 03 Jun 2025<br>🕙 10:00</p>
+                        <p class="poli"> 🏛️ Klinik Gigi Umum<br>Ruang 101, Lt.1</p>
+                        <small class="dibuat">🌀 Dibuat: 02 Jun 2025, 01:12</small>
+                    </div>
+
+                    <div class="tiket-footer">
+                        <div class="actions">
+                            <button class="btn-status selesai">Selesai</button>
+                            <button class="btn-status ulang">Panggil Pasien</button>
+                            <button class="btn-status batal">Batalkan</button>
+                        </div>
+                        <button class="btn-cetak">Cetak</button>
+                    </div>
+                </div>
+
+                <!-- duplikat kartu -->
+                <div class="tiket-card">
+                    <div class="tiket-header">
+                        <div class="kode">
+                            <span class="kode-value">A024</span>
+                            <span class="kode-title">Kode Antrian</span>
+                        </div>
+                    </div>
+                    <div class="tiket-body">
+                        <h4 class="kode-booking">2222222222222</h4>
+                        <p class="dokter">👩‍⚕️ dr. Amanda Wijaya</p>
+                        <p class="jadwal">🗓️ Tuesday, 03 Jun 2025<br>🕙 10:00</p>
+                        <p class="poli"> 🏛️ Klinik Gigi Umum<br>Ruang 101, Lt.1</p>
+                        <small class="dibuat">🌀 Dibuat: 02 Jun 2025, 01:12</small>
+                    </div>
+                    <div class="tiket-footer">
+                        <div class="actions">
+                            <button class="btn-status selesai">Selesai</button>
+                            <button class="btn-status ulang">Panggil Pasien</button>
+                            <button class="btn-status batal">Batalkan</button>
+                        </div>
+                        <button class="btn-cetak">Cetak</button>
+                    </div>
+                </div>
+
+                <!-- duplikat kartu -->
+                <div class="tiket-card">
+                    <div class="tiket-header">
+                        <div class="kode">
+                            <span class="kode-value">A025</span>
+                            <span class="kode-title">Kode Antrian</span>
+                        </div>
+                    </div>
+                    <div class="tiket-body">
+                        <h4 class="kode-booking">333333333333</h4>
+                        <p class="dokter">👩‍⚕️ dr. Amanda Wijaya</p>
+                        <p class="jadwal">🗓️ Tuesday, 03 Jun 2025<br>🕙 10:00</p>
+                        <p class="poli"> 🏛️ Klinik Gigi Umum<br>Ruang 101, Lt.1</p>
+                        <small class="dibuat">🌀 Dibuat: 02 Jun 2025, 01:12</small>
+                    </div>
+                    <div class="tiket-footer">
+                        <div class="actions">
+                            <button class="btn-status selesai">Selesai</button>
+                            <button class="btn-status ulang">Panggil Pasien</button>
+                            <button class="btn-status batal">Batalkan</button>
+                        </div>
+                        <button class="btn-cetak">Cetak</button>
+                    </div>
+                </div>
+                <!-- duplikat kartu -->
+                <div class="tiket-card">
+                    <div class="tiket-header">
+                        <div class="kode">
+                            <span class="kode-value">A026</span>
+                            <span class="kode-title">Kode Antrian</span>
+                        </div>
+                    </div>
+                    <div class="tiket-body">
+                        <h4 class="kode-booking">44444444444</h4>
+                        <p class="dokter">👩‍⚕️ dr. Amanda Wijaya</p>
+                        <p class="jadwal">🗓️ Tuesday, 03 Jun 2025<br>🕙 10:00</p>
+                        <p class="poli"> 🏛️ Klinik Gigi Umum<br>Ruang 101, Lt.1</p>
+                        <small class="dibuat">🌀 Dibuat: 02 Jun 2025, 01:12</small>
+                    </div>
+                    <div class="tiket-footer">
+                        <div class="actions">
+                            <button class="btn-status selesai">Selesai</button>
+                            <button class="btn-status ulang">Panggil Pasien</button>
+                            <button class="btn-status batal">Batalkan</button>
+                        </div>
+                        <button class="btn-cetak">Cetak</button>
+                    </div>
+                </div>
+                <!-- duplikat kartu -->
+                <div class="tiket-card">
+                    <div class="tiket-header">
+                        <div class="kode">
+                            <span class="kode-value">A027</span>
+                            <span class="kode-title">Kode Antrian</span>
+                        </div>
+                    </div>
+                    <div class="tiket-body">
+                        <h4 class="kode-booking">55555555555</h4>
+                        <p class="dokter">👩‍⚕️ dr. Amanda Wijaya</p>
+                        <p class="jadwal">🗓️ Tuesday, 03 Jun 2025<br>🕙 10:00</p>
+                        <p class="poli"> 🏛️ Klinik Gigi Umum<br>Ruang 101, Lt.1</p>
+                        <small class="dibuat">🌀 Dibuat: 02 Jun 2025, 01:12</small>
+                    </div>
+                    <div class="tiket-footer">
+                        <div class="actions">
+                            <button class="btn-status selesai">Selesai</button>
+                            <button class="btn-status ulang">Panggil Pasien</button>
+                            <button class="btn-status batal">Batalkan</button>
+                        </div>
+                        <button class="btn-cetak">Cetak</button>
+                    </div>
+                </div>
+                <!-- duplikat kartu -->
+                <div class="tiket-card">
+                    <div class="tiket-header">
+                        <div class="kode">
+                            <span class="kode-value">A028</span>
+                            <span class="kode-title">Kode Antrian</span>
+                        </div>
+                    </div>
+                    <div class="tiket-body">
+                        <h4 class="kode-booking">6666666666666</h4>
+                        <p class="dokter">👩‍⚕️ dr. Amanda Wijaya</p>
+                        <p class="jadwal">🗓️ Tuesday, 03 Jun 2025<br>🕙 10:00</p>
+                        <p class="poli"> 🏛️ Klinik Gigi Umum<br>Ruang 101, Lt.1</p>
+                        <small class="dibuat">🌀 Dibuat: 02 Jun 2025, 01:12</small>
+                    </div>
+                    <div class="tiket-footer">
+                        <div class="actions">
+                            <button class="btn-status selesai">Selesai</button>
+                            <button class="btn-status ulang">Panggil Pasien</button>
+                            <button class="btn-status batal">Batalkan</button>
+                        </div>
+                        <button class="btn-cetak">Cetak</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

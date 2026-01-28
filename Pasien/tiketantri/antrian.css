@@ -1,0 +1,289 @@
+/* DASHBOARD */
+body {
+  display: flex;
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--light-bg);
+  color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar .logo {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  font-weight: 600;
+}
+
+.sidebar .logo img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 10px;
+}
+
+.sidebar nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background-color: var(--secondary);
+}
+
+.sidebar nav a.logout {
+  margin-top: auto;
+  background-color: #fff;
+  color: var(--primary);
+  text-align: center;
+}
+
+/* MAIN */
+.main-content {
+  margin-left: 300px;
+  margin-right: 30px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+/* HEADER */
+.header {
+  background: white;
+  padding: 1rem 1rem;
+  display: flex;
+  justify-content: flex-end;
+  border-bottom: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.user-info img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* HEADER */
+.tiket-header {
+  background: #6a1b9a;
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.kode-value {
+  font-size: 18px;
+  font-weight: 600;
+  display: block;
+  text-align: center;
+}
+
+.kode-title {
+  font-size: 13px;
+  text-align: center;
+  display: block;
+}
+
+/* BODY */
+.tiket-body {
+  text-align: left;
+  color: #333;
+  font-size: 14px;
+}
+
+.tiket-body h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.tiket-body p {
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+.tiket-body small {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #777;
+}
+
+/* FOOTER */
+.tiket-footer {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.btn-status {
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.selesai {
+  background: #E8F5E9;
+  color: #388E3C;
+  border: 1px solid #81C784;
+}
+
+.ulang {
+  background: #E3F2FD;
+  color: #1976D2;
+  border: 1px solid #64B5F6;
+}
+
+.batal {
+  background: #FFEBEE;
+  color: #D32F2F;
+  border: 1px solid #EF9A9A;
+}
+
+.btn-cetak {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 5px;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-cetak:hover {
+  background: #f5f5f5;
+}
+/* ==== USER GRID ==== */
+.tiket-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-content: center;
+  align-items: start;
+  margin-top: 20px;
+}
+
+.tiket-card {
+  background: #fff;
+  border-radius: 20px; /* biar bulet */
+  padding: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tiket-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.tiket-header {
+  background: #6b2c91;
+  color: #fff;
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+
+.btn-setting {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: var(--primary);
+  transition: transform 0.2s;
+}
+
+.btn-setting:hover {
+  transform: rotate(30deg);
+}
+.tiket-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.tiket-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  display: 18 flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tiket-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn-semua {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-willcome,
+.btn-batal,
+.btn-selesai,
+.btn-cancel {
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-add:hover {
+  background: var(--secondary);
+}

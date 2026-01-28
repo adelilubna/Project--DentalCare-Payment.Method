@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Pengguna | Joy Dental</title>
+  <link rel="stylesheet" href="user.css">
+  <link rel="stylesheet" href="global.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo">
+      <h2>Joy Dental</h2>
+    </div>
+    <nav class="menu">
+      <p class="menu-title">CLINIC</p>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Janji Temu</a></li>
+        <li><a href="#">Dokter</a></li>
+        <li><a href="#">Poliklinik</a></li>
+        <li><a href="#">Tiket Antrean</a></li>
+        <li><a href="#">Profil</a></li>
+        <li><a href="#">Bantuan</a></li>
+      </ul>
+
+      <p class="menu-title">DOCTOR</p>
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Antrean Pasien</a></li>
+        <li><a href="#">Riwayat Konsultasi</a></li>
+        <li><a href="#">Laporan Harian</a></li>
+        <li><a href="#">Profil Dokter</a></li>
+      </ul>
+
+      <p class="menu-title">ADMIN</p>
+      <ul>
+        <li class="active"><a href="#">Manajemen Pengguna</a></li>
+        <li><a href="#">Manajemen Dokter</a></li>
+        <li><a href="#">Manajemen Poliklinik</a></li>
+        <li><a href="#">Keluar</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar">
+      <h1>Manajemen Pengguna</h1>
+      <div class="user-info">
+        <p>Admin</p>
+        <img src="/Admin/assets/images/admin.jpg" alt="Admin">
+      </div>
+    </header>
+
+    <section class="content">
+      <div class="content-header">
+        <div>
+          <h2>12 Pengguna</h2>
+          <p>Kelola data pengguna, termasuk menambah, mengubah, menghapus, serta memantau aktivitas akun yang terdaftar.</p>
+        </div>
+        <button class="btn-add">+ Tambah Akun</button>
+      </div>
+
+      <div class="user-grid">
+        <div class="user-card">
+          <div class="user-top">
+            <img src="/Admin/assets/images/dokter.jpeg" alt="User">
+            <div>
+              <h3>Farren Burgh</h3>
+              <p class="email">farren123@gmail.com</p>
+            </div>
+            <span class="role-tag">USER</span>
+          </div>
+          <div class="user-info">
+          <div>
+            <p>🆔 NIK: 123456789011111</p>
+            <p>📞 +62 8123 4567 880</p>
+            <p>📅 Terdaftar: 20 Okt 2025</p>
+            <p>🕓 Update: 30 Okt 2025</p>
+          </div>
+          </div>
+          <div class="user-footer">
+            <button class="btn-setting">⚙️</button>
+          </div>
+        </div>
+
+        <!-- Duplikasi card  -->
+        <div class="user-card">
+          <div class="user-top">
+            <img src="/Admin/assets/images/dokter.jpeg" alt="User">
+            <div>
+              <h3>Farren Burgh</h3>
+              <p class="email">farren123@gmail.com</p>
+            </div>
+            <span class="role-tag">USER</span>
+          </div>
+          <div class="user-info">
+            <div
+            <p>🆔 NIK: 123456789011111</p>
+            <p>📞 +62 8123 4567 880</p>
+            <p>📅 Terdaftar: 20 Okt 2025</p>
+            <p>🕓 Update: 30 Okt 2025</p>
+          </div>
+          </div>
+          <div class="user-footer">
+            <button class="btn-setting">⚙️</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+/* LOGIN ADMIN*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #6b2c91;
+  --secondary: #541f73;
+  --text: #333;
+  --font-main: 'Poppins', sans-serif;
+}
+
+body.login-page {
+  font-family: var(--font-main);
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* DASHBOARD ADMIN*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #6b2c91;
+  --secondary: #541f73;
+  --light-bg: #f8f9fb;
+  --text: #333;
+  --text2: white;
+  --font-main: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--light-bg);
+}
+
+body.dashboard-page {
+  font-family: var(--font-main);
+  background-color: var(--light-bg);
+  color: var(--text);
+} 

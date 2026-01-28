@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bertemu Dokter | Joy Dental</title>
+    <link rel="stylesheet" href="/Admin/assets/global.css" />
+    <link rel="stylesheet" href="fiks.css" />
+</head>
+
+<body class="dashboard-page">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="/Admin/assets/images/logo.png" alt="Joy Dental Logo">
+            <span>Joy Dental</span>
+        </div>
+        <nav>
+            <a href="#">🏠 Dashboard</a>
+            <a href="#" class="active">🗓️ Janji Temu</a>
+            <a href="#">👩‍⚕️👨‍⚕️ Dokter</a>
+            <a href="#">🏥 Layanan</a>
+            <a href="#">📋 Tiket Antrian</a>
+            <a href="#">👤 Profil</a>
+            <a href="#">❔ Bantuan</a>
+            <a href="#">⬅ Keluar</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="header">
+            <div class="user-info">
+                <span>Kamera Depan | Pasien</span>
+                <img src="/Admin/assets/images/pasien1.jpg" alt="Foto Pasien">
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Daftar Antrean Lebih Mudah</h2>
+                <p>"apayah ini nama webny" akan membantu anda menemukan dan menjadwalkan konsultasi
+                    dengan dokter profesional di Klinik Joy Dental.</p>
+                <span class="subtitle">Semoga Anda Lekas Sembuh</span>
+            </div>
+            <img src="/Admin/assets/images/dashboardpasien.png" alt="Dokter" class="hero-img">
+        </section>
+
+        <!-- FORM BOOKING -->
+        <div class="container">
+
+            <!-- Dokter -->
+            <div class="section">
+                <div class="section-header">
+                    <i class="icon">👨‍⚕️</i> Dokter
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label>Pilih Dokter</label>
+                        <select>
+                            <option>Dr. dr. Amanda Wijaya</option>
+                        </select>
+                        <span class="hint">Silahkan pilih dokter Anda</span>
+                    </div>
+
+                    <div class="field">
+                        <label>Spesialisasi</label>
+                        <input type="text" value="Dokter Gigi Umum" disabled>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jadwal -->
+            <div class="section">
+                <div class="section-header">
+                    <i class="icon">📅</i> Pilih Jadwal Kunjungan
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label>Pilih Tanggal *</label>
+                        <input type="date" value="2025-11-04">
+                        <span class="hint">Pilih tanggal dan jam kunjungan Anda</span>
+                    </div>
+
+                    <div class="field">
+                        <label>Pilih Jam *</label>
+                        <select>
+                            <option>08:00 WIB</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Identitas -->
+            <div class="section">
+                <div class="section-header">
+                    <i class="icon">🧍</i> Identitas Pasien
+                </div>
+
+                <div class="radio-line">
+                    <input type="radio" name="pasien">
+                    <label>Pasien Lain</label>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label>Nama Lengkap Anda</label>
+                        <input type="text" value="Kamera Depan">
+                    </div>
+
+                    <div class="field">
+                        <label>NIK (Nomor Induk Kependudukan)</label>
+                        <input type="text" value="1234567890000000">
+                    </div>
+                </div>
+
+                <!-- Konfirmasi Layanan -->
+                <div class="service-box">
+                    <img src="/Admin/assets/images/scaling.jpg" alt="layanan">
+                    <div class="service-info">
+                        <h3>Kawat Gigi Ceramic</h3>
+                        <p>Alternatif estetik dengan bahan berwarna gigi yang tampak natural dan nyaman digunakan.</p>
+                    </div>
+
+                    <div class="service-price">
+                        <span>Total Harga</span>
+                        <h2>Rp 10.999.999</h2>
+                        <button class="btn-small">Ubah</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pembayaran -->
+            <div class="section">
+                <div class="section-header">
+                    <i class="icon">💳</i> Pembayaran
+                </div>
+
+                <div class="field">
+                    <label>Metode Pembayaran *</label>
+                    <select>
+                        <option>Pilih Metode Pembayaran</option>
+                    </select>
+                    <span class="hint">Pilih metode pembayaran Anda</span>
+                </div>
+            </div>
+
+            <button class="btn-confirm">Konfirmasi Pembayaran</button>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
